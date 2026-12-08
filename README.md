@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://pikomc.pl">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=30&duration=2800&pause=1200&color=3B82F6&center=true&vCenter=true&width=640&height=60&lines=Szymon+Budzy%C5%84ski;Founder+of+PIKOMC+sp.+z+o.o.;Games+%C2%B7+Web+%C2%B7+Open+Source+%C2%B7+AI" alt="Szymon Budzyński" />
+  <img src="assets/header.svg" alt="Szymon Budzyński" />
 </a>
 
 **Founder of [PIKOMC sp. z o.o.](https://pikomc.pl), a software house and gaming media company from Poland.**<br>
@@ -9,10 +9,10 @@ I build Minecraft networks, Roblox games, web platforms and open-source desktop 
 
 <br>
 
-<a href="https://pikomc.pl"><img src="https://img.shields.io/badge/PikoMC.pl-2563EB?style=flat-square&logo=googlechrome&logoColor=white" alt="PikoMC.pl"></a>
-<a href="https://x.com/AIDailyLeaks"><img src="https://img.shields.io/badge/@AIDailyLeaks-000000?style=flat-square&logo=x&logoColor=white" alt="X: @AIDailyLeaks"></a>
-<a href="https://www.youtube.com/@PikoMC"><img src="https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"></a>
-<a href="https://github.com/fursonek?tab=repositories"><img src="https://img.shields.io/badge/Repositories-181717?style=flat-square&logo=github&logoColor=white" alt="Repositories"></a>
+<a href="https://pikomc.pl"><img src="assets/badge-pikomc-pl.svg" alt="PikoMC.pl"></a>
+<a href="https://x.com/AIDailyLeaks"><img src="assets/badge-aidailyleaks.svg" alt="X: @AIDailyLeaks"></a>
+<a href="https://www.youtube.com/@PikoMC"><img src="assets/badge-youtube.svg" alt="YouTube"></a>
+<a href="https://github.com/fursonek?tab=repositories"><img src="assets/badge-repositories.svg" alt="Repositories"></a>
 
 </div>
 
@@ -37,10 +37,9 @@ I'm Szymon, 23, based in Poland. I run **PIKOMC sp. z o.o.**, where a small team
       <h3>🖼️ <a href="https://github.com/fursonek/piko-wallpaper">Piko Wallpaper</a></h3>
       A free, open-source live wallpaper engine for Windows: shaders, videos and images behind your desktop icons.
       <br><br>
-      <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust">
-      <img src="https://img.shields.io/badge/Svelte-FF3E00?style=flat-square&logo=svelte&logoColor=white" alt="Svelte">
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-      <img src="https://img.shields.io/github/stars/fursonek/piko-wallpaper?style=flat-square&label=stars&color=2563EB" alt="Stars">
+      <img src="assets/badge-rust.svg" alt="Rust">
+      <img src="assets/badge-svelte.svg" alt="Svelte">
+      <img src="assets/badge-typescript.svg" alt="TypeScript">
     </td>
     <td width="50%" valign="top">
       <h3>💸 <a href="https://paytip.pl">PayTip.pl</a></h3>
@@ -79,7 +78,7 @@ I'm Szymon, 23, based in Poland. I run **PIKOMC sp. z o.o.**, where a small team
       <h3>🧱 Roblox games</h3>
       Original games built and scaled on the Roblox platform.
       <br><br>
-      <img src="https://img.shields.io/badge/Luau-00A2FF?style=flat-square&logo=roblox&logoColor=white" alt="Luau">
+      <img src="assets/badge-luau.svg" alt="Luau">
       <code>Game dev</code>
     </td>
   </tr>
@@ -103,12 +102,12 @@ I'm Szymon, 23, based in Poland. I run **PIKOMC sp. z o.o.**, where a small team
 **1,000,000+ combined subscribers** across six gaming channels.
 
 <p>
-  <a href="https://www.youtube.com/@PikoMC"><img src="https://img.shields.io/badge/PikoMC-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="PikoMC"></a>
-  <a href="https://www.youtube.com/@Fezuu"><img src="https://img.shields.io/badge/Fezuu-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="Fezuu"></a>
-  <a href="https://www.youtube.com/@uNNseMC"><img src="https://img.shields.io/badge/uNNseMC-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="uNNseMC"></a>
-  <a href="https://www.youtube.com/@TrekitMC"><img src="https://img.shields.io/badge/TrekitMC-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="TrekitMC"></a>
-  <a href="https://www.youtube.com/@Furson"><img src="https://img.shields.io/badge/Furson-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="Furson"></a>
-  <a href="https://www.youtube.com/@PikoPlus"><img src="https://img.shields.io/badge/PikoPlus-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="PikoPlus"></a>
+  <a href="https://www.youtube.com/@PikoMC"><img src="assets/badge-yt-pikomc.svg" alt="PikoMC"></a>
+  <a href="https://www.youtube.com/@Fezuu"><img src="assets/badge-yt-fezuu.svg" alt="Fezuu"></a>
+  <a href="https://www.youtube.com/@uNNseMC"><img src="assets/badge-yt-unnsemc.svg" alt="uNNseMC"></a>
+  <a href="https://www.youtube.com/@TrekitMC"><img src="assets/badge-yt-trekitmc.svg" alt="TrekitMC"></a>
+  <a href="https://www.youtube.com/@Furson"><img src="assets/badge-yt-furson.svg" alt="Furson"></a>
+  <a href="https://www.youtube.com/@PikoPlus"><img src="assets/badge-yt-pikoplus.svg" alt="PikoPlus"></a>
 </p>
 
 <br>
@@ -119,10 +118,10 @@ Java first, but I pick the tool that fits the job.
 
 | | |
 | :-- | :-- |
-| **Languages** | <img src="https://skillicons.dev/icons?i=java,kotlin,rust,ts,js,py,lua,go,cs,cpp,bash" height="36" alt="Java, Kotlin, Rust, TypeScript, JavaScript, Python, Lua/Luau, Go, C#, C++, Bash"> |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=svelte,react,nextjs,vue,tailwind,html,css,vite" height="36" alt="Svelte, React, Next.js, Vue, Tailwind CSS, HTML, CSS, Vite"> |
-| **Backend** | <img src="https://skillicons.dev/icons?i=spring,nodejs,express,nestjs,mysql,postgres,redis,mongodb" height="36" alt="Spring, Node.js, Express, NestJS, MySQL, PostgreSQL, Redis, MongoDB"> |
-| **Infra & tooling** | <img src="https://skillicons.dev/icons?i=docker,linux,nginx,cloudflare,githubactions,git,gradle,maven,idea" height="36" alt="Docker, Linux, Nginx, Cloudflare, GitHub Actions, Git, Gradle, Maven, IntelliJ IDEA"> |
+| **Languages** | <img src="assets/tech-languages.svg" height="36" alt="Java, Kotlin, Rust, TypeScript, JavaScript, Python, Lua/Luau, Go, C#, C++, Bash"> |
+| **Frontend** | <img src="assets/tech-frontend.svg" height="36" alt="Svelte, React, Next.js, Vue, Tailwind CSS, HTML, CSS, Vite"> |
+| **Backend** | <img src="assets/tech-backend.svg" height="36" alt="Spring, Node.js, Express, NestJS, MySQL, PostgreSQL, Redis, MongoDB"> |
+| **Infra & tooling** | <img src="assets/tech-infra.svg" height="36" alt="Docker, Linux, Nginx, Cloudflare, GitHub Actions, Git, Gradle, Maven, IntelliJ IDEA"> |
 | **Game & desktop** | Minecraft (Paper · Velocity · BungeeCord), Roblox (Luau), Tauri, Discord bots |
 
 <br>
