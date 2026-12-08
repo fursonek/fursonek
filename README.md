@@ -75,7 +75,7 @@ I'm Szymon, 23, based in Poland. I run **PIKOMC sp. z o.o.**, where a small team
       <code>Minecraft</code>
     </td>
     <td width="50%" valign="top">
-      <h3>🧱 Roblox games</h3>
+      <h3><img src="assets/logos/roblox.svg" width="28" height="28" align="absmiddle" alt="Roblox logo">&nbsp; Roblox games</h3>
       Original games built and scaled on the Roblox platform.
       <br><br>
       <img src="assets/badge-luau.svg" alt="Luau">
@@ -92,7 +92,7 @@ I'm Szymon, 23, based in Poland. I run **PIKOMC sp. z o.o.**, where a small team
 | :-- | :-- |
 | <img src="assets/logos/pikomc.png" width="32" height="32" align="absmiddle" alt="PikoMC logo">&nbsp; **[PikoMC.pl](https://pikomc.pl)** | 🟢 Live · flagship network |
 | <img src="assets/logos/lumomc.png" width="32" height="32" align="absmiddle" alt="LumoMC logo">&nbsp; **[LumoMC.pl](https://lumomc.pl)** | 🟢 Live |
-| <img src="assets/logos/wowmc.png" width="32" height="32" align="absmiddle" alt="WowMC logo">&nbsp; **[WowMC.pl](https://wowmc.pl)** | 🟢 Live |
+| <img src="assets/logos/wowmc.png" width="40" height="32" align="absmiddle" alt="WowMC logo">&nbsp; **[WowMC.pl](https://wowmc.pl)** | 🟢 Live |
 | **NanoMC.pl** | ⚪ Retired |
 
 <br>
