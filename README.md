@@ -4,7 +4,7 @@
   <img src="assets/header.svg" alt="Szymon Budzyński" />
 </a>
 
-**Founder of [PIKOMC sp. z o.o.](https://pikomc.pl), a software house and gaming media company from Poland.**<br>
+**Founder of <img src="assets/logos/pikomc.png" width="20" height="20" align="absmiddle" alt="PikoMC logo"> [PIKOMC sp. z o.o.](https://pikomc.pl), a software house and gaming media company from Poland.**<br>
 I build Minecraft networks, Roblox games, web platforms and open-source desktop apps.
 
 <br>
