@@ -34,7 +34,7 @@ I'm Szymon, 23, based in Poland. I run **PIKOMC sp. z o.o.**, where a small team
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🖼️ <a href="https://github.com/fursonek/piko-wallpaper">Piko Wallpaper</a></h3>
+      <h3><img src="assets/logos/piko-wallpaper.png" width="28" height="28" align="absmiddle" alt="Piko Wallpaper logo">&nbsp; <a href="https://github.com/fursonek/piko-wallpaper">Piko Wallpaper</a></h3>
       A free, open-source live wallpaper engine for Windows: shaders, videos and images behind your desktop icons.
       <br><br>
       <img src="assets/badge-rust.svg" alt="Rust">
@@ -42,7 +42,7 @@ I'm Szymon, 23, based in Poland. I run **PIKOMC sp. z o.o.**, where a small team
       <img src="assets/badge-typescript.svg" alt="TypeScript">
     </td>
     <td width="50%" valign="top">
-      <h3>💸 <a href="https://paytip.pl">PayTip.pl</a></h3>
+      <h3><img src="assets/logos/paytip.svg" width="28" height="28" align="absmiddle" alt="PayTip logo">&nbsp; <a href="https://paytip.pl">PayTip.pl</a></h3>
       Tips for streamers and YouTubers. BLIK, card or bank transfer, with an alert on stream within a second.
       <br><br>
       <code>New</code>
@@ -52,14 +52,14 @@ I'm Szymon, 23, based in Poland. I run **PIKOMC sp. z o.o.**, where a small team
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🏢 <a href="https://pikohub.pl">PikoHub.pl</a></h3>
+      <h3><img src="assets/logos/pikohub.svg" width="28" height="28" align="absmiddle" alt="PikoHub logo">&nbsp; <a href="https://pikohub.pl">PikoHub.pl</a></h3>
       Websites for local businesses: design, hosting, domain and SEO in a single monthly subscription.
       <br><br>
       <code>New</code>
       <code>Web studio</code>
     </td>
     <td width="50%" valign="top">
-      <h3>🎵 <a href="https://zgadnijhit.pl">ZgadnijHit.pl</a></h3>
+      <h3><img src="assets/logos/zgadnijhit.svg" width="28" height="28" align="absmiddle" alt="ZgadnijHit logo">&nbsp; <a href="https://zgadnijhit.pl">ZgadnijHit.pl</a></h3>
       A browser game where you guess the song from a short clip.
       <br><br>
       <code>Browser game</code>
@@ -68,7 +68,7 @@ I'm Szymon, 23, based in Poland. I run **PIKOMC sp. z o.o.**, where a small team
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>📋 <a href="https://minecraftserwerylista.pl">MinecraftSerweryLista.pl</a></h3>
+      <h3><img src="assets/logos/minecraftserwerylista.png" width="28" height="28" align="absmiddle" alt="MinecraftSerweryLista logo">&nbsp; <a href="https://minecraftserwerylista.pl">MinecraftSerweryLista.pl</a></h3>
       A directory of Polish Minecraft servers.
       <br><br>
       <code>Web platform</code>
@@ -90,9 +90,9 @@ I'm Szymon, 23, based in Poland. I run **PIKOMC sp. z o.o.**, where a small team
 
 | Server | Status |
 | :-- | :-- |
-| **[PikoMC.pl](https://pikomc.pl)** | 🟢 Live · flagship network |
-| **[LumoMC.pl](https://lumomc.pl)** | 🟢 Live |
-| **[WowMC.pl](https://wowmc.pl)** | 🟢 Live |
+| <img src="assets/logos/pikomc.png" width="32" height="32" align="absmiddle" alt="PikoMC logo">&nbsp; **[PikoMC.pl](https://pikomc.pl)** | 🟢 Live · flagship network |
+| <img src="assets/logos/lumomc.png" width="32" height="32" align="absmiddle" alt="LumoMC logo">&nbsp; **[LumoMC.pl](https://lumomc.pl)** | 🟢 Live |
+| <img src="assets/logos/wowmc.png" width="32" height="32" align="absmiddle" alt="WowMC logo">&nbsp; **[WowMC.pl](https://wowmc.pl)** | 🟢 Live |
 | **NanoMC.pl** | ⚪ Retired |
 
 <br>
