@@ -58,21 +58,25 @@ I also run [@AIDailyLeaks](https://x.com/AIDailyLeaks) on X, covering AI news, c
 
 ## Minecraft networks
 
-Three live networks, with **PikoMC** as the flagship.
+I run three networks, with **PikoMC** as the flagship. I also created **NanoMC** from the ground up, though I no longer work on it.
 
 <table>
   <tr>
-    <td width="282" align="center">
+    <td width="212" align="center">
       <a href="https://pikomc.pl"><img src="assets/logos/pikomc.webp" width="160" height="88" alt=""></a><br>
-      <b><a href="https://pikomc.pl">PikoMC.pl</a></b>
+      <sub><b><a href="https://pikomc.pl">PikoMC</a></b></sub>
     </td>
-    <td width="282" align="center">
+    <td width="212" align="center">
       <a href="https://lumomc.pl"><img src="assets/logos/lumomc.webp" width="160" height="88" alt=""></a><br>
-      <b><a href="https://lumomc.pl">LumoMC.pl</a></b>
+      <sub><b><a href="https://lumomc.pl">LumoMC</a></b></sub>
     </td>
-    <td width="282" align="center">
+    <td width="212" align="center">
       <a href="https://wowmc.pl"><img src="assets/logos/wowmc.webp" width="160" height="88" alt=""></a><br>
-      <b><a href="https://wowmc.pl">WowMC.pl</a></b>
+      <sub><b><a href="https://wowmc.pl">WowMC</a></b></sub>
+    </td>
+    <td width="212" align="center">
+      <a href="https://nanomc.pl"><img src="assets/logos/nanomc.webp" width="160" height="88" alt=""></a><br>
+      <sub><b><a href="https://nanomc.pl">NanoMC</a></b></sub>
     </td>
   </tr>
 </table>
@@ -119,4 +123,4 @@ Java first, but I pick the tool that fits the job.
 
 ## Work with me
 
-Have a project in mind? Reach me through [pikomc.pl](https://pikomc.pl) or on [X](https://x.com/AIDailyLeaks).
+Have a project in mind? Get in touch through **[PikoHub.pl](https://pikohub.pl)**.
